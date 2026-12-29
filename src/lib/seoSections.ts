@@ -22,7 +22,7 @@ export type SeoSection = {
 export const SEO_SECTIONS: SeoSection[] = [
   { prefix: "/blacklink", label: "Black Link", words: ["Black Link", "Blacklink"] },
   { prefix: "/community", label: "Community", words: ["Anoneurx Community", "Community"] },
-  { prefix: "/people", label: "People", words: ["Anoneurx Team", "People"] },
+  { prefix: "/people", label: "Team", words: ["Anoneurx Team", "Team"] },
   { prefix: "/arcadeum", label: "Arcadeum", words: ["Anoneurx Arcadeum", "Arcadeum"] },
   { prefix: "/connect", label: "Connect", words: ["Anoneurx Connect", "Connect"] },
   { prefix: "/notes", label: "Notes", words: ["Notes"] },

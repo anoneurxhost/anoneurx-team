@@ -66,7 +66,7 @@ export interface TeamPortfolio {
 export const teamPortfolios: Record<string, TeamPortfolio> = {
   muhammadqasim: {
     slug: 'muhammadqasim',
-    department: 'dep',
+    department: 'Leadership',
     name: 'Muhammad Qasim',
     title: 'Founder & Systems Architect',
     tagline: 'Building operating systems, programming languages, and the future of computing.',

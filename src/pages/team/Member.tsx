@@ -3,8 +3,8 @@ import { ArrowLeft, ArrowUpRight } from "lucide-react";
 import { Link, useParams } from "react-router-dom";
 import PageTransition from "@/components/PageTransition";
 import SEO from "@/components/SEO";
-import AstraLoop from "@/components/people/AstraLoop";
-import { EmailButton, Mark, ProfileStyles } from "@/components/people/ProfileKit";
+import AstraLoop from "@/components/team/AstraLoop";
+import { EmailButton, Mark, ProfileStyles } from "@/components/team/ProfileKit";
 import { teamPortfolios } from "@/data/teamPortfolios";
 import { canonicalUrl } from "@/lib/site";
 import NotFound from "@/pages/other/NotFound";
@@ -64,7 +64,7 @@ const Member = () => {
             "@context": "https://schema.org",
             "@type": "BreadcrumbList",
             itemListElement: [
-              { "@type": "ListItem", position: 1, name: "People", item: canonicalUrl("/people") },
+              { "@type": "ListItem", position: 1, name: "Team", item: canonicalUrl("/people") },
               { "@type": "ListItem", position: 2, name: profile.name, item: url },
             ],
           },
@@ -72,7 +72,6 @@ const Member = () => {
       />
       <ProfileStyles />
       <style>{`
-        .member-page ::selection { background: #d9c4ff; color: #21143f; }
         .member-dark :focus-visible { outline-color: #e6d8ff; }
       `}</style>
       <div className="profile-page member-page min-h-screen bg-[#f4f1fa] text-[#21143f]">
@@ -80,7 +79,7 @@ const Member = () => {
           <nav aria-label="Profile" className="flex items-center justify-between py-6 text-[15px] font-medium sm:py-8">
             <Link to="/" className="inline-flex items-center gap-2.5 font-semibold"><Mark className="h-9 mix-blend-multiply" />Anoneurx</Link>
             <Link to="/people" className="group inline-flex items-center gap-2 py-2">
-              <ArrowLeft className="h-4 w-4 transition-transform duration-200 group-hover:-translate-x-1" />All people
+              <ArrowLeft className="h-4 w-4 transition-transform duration-200 group-hover:-translate-x-1" />Whole team
             </Link>
           </nav>
 
@@ -139,7 +138,7 @@ const Member = () => {
               {profile.timeline.map((t) => (
                 <li key={t.title} className="grid gap-x-10 gap-y-2 border-t border-[#d8cfe9] py-7 sm:grid-cols-[11rem_1fr] lg:grid-cols-[11rem_1fr_1.2fr]">
                   <p className="text-[17px] text-[#6b6085]">{t.year}</p>
-                  <h3 className="text-xl font-semibold tracking-[-0.02em]" style={{ color: "inherit" }}>{t.title}</h3>
+                  <h3 className="text-xl font-semibold tracking-[-0.02em]">{t.title}</h3>
                   <p className="max-w-[46ch] text-[17px] leading-relaxed text-[#4d4366] sm:col-start-2 lg:col-start-3">{t.description}</p>
                 </li>
               ))}
